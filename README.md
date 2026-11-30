@@ -12,7 +12,6 @@ MATLAB implementation of experimental modal analysis using impact-hammer excitat
 ## Repository Contents
 - Experimental_Data.dat – Experimental force and acceleration measurements.
 - Modal_Analysis.m – Main MATLAB script for FRF estimation, modal parameter identification, and result visualization.
-- intersections.m – External utility function by Douglas M. Schwarz, used for damping ratio estimation (include only if its license permits redistribution).
 
 ## How to Run
 - Place the experimental data file and the required MATLAB function files in the same directory.
