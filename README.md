@@ -4,7 +4,7 @@ MATLAB implementation of experimental modal analysis using impact-hammer excitat
 
 ## Methodology
 - Estimated ten frequency response functions (FRFs) using auto-spectral density (ASD) and cross-spectral density (CSD) functions.
-- Identified the first five natural frequencies using peak detection (findpeaks) and estimated the corresponding damping ratios using the peak amplitude method.
+- Identified the first five natural frequencies using peak detection (findpeaks) and estimated the corresponding damping ratios using the Peak-Amplitude method.
 - Extracted the first four mode shapes from the imaginary part of the selected FRF.
 - Performed modal analysis using MATLAB's modalfrf, modalsd, and modalfit functions, including stabilization diagram construction and model order selection.
 - Compared the modal parameters and reconstructed FRF obtained through MATLAB's built-in functions with those from the independently implemented procedure to assess the consistency of the results.
