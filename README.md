@@ -14,11 +14,9 @@ MATLAB implementation of experimental modal analysis using impact-hammer excitat
 - Modal_Analysis.m – Main MATLAB script for FRF estimation, modal parameter identification, and result visualization.
 
 ## How to Run
-- Place the experimental data file and the required MATLAB function files in the same directory.
-- If intersections.m is not included, download it from MATLAB Central File Exchange and add it to the MATLAB path.
-- Open and run Modal_Analysis.m in MATLAB.
-
-The script performs the FRF estimation, modal parameter identification, and comparison of the two analysis approaches.
+1. Download intersections.m from MATLAB Central File Exchange.
+2. Place Experimental_Data.dat, Modal_Analysis.m, and intersections.m in the same directory.
+3. Open and run Modal_Analysis.m in MATLAB.
 
 ## External Reference
-Douglas M. Schwarz, Fast and Robust Curve Intersections, MATLAB Central File Exchange, Version 2.0 (2017).
+Douglas Schwarz (2026). Fast and Robust Curve Intersections (https://www.mathworks.com/matlabcentral/fileexchange/11837-fast-and-robust-curve-intersections), MATLAB Central File Exchange.
